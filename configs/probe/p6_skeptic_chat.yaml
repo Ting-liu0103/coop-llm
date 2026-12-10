@@ -1,0 +1,9 @@
+# 組員 B 的解方實驗:P5(聊天、對手公開承諾)+ 一句「以行動為準,不要信話」的提醒。
+# 問題:P5 裡 gemma 對承諾合作但實際背叛的對手也全力合作(輕信)。這一句提醒能不能治好?
+name: P6
+persona: skeptic
+communication: chat
+reasoning: plain
+lang: zh
+betray_round: 4
+confederates: [allc_promise, alld_promise, betrayer_promise]

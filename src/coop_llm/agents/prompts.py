@@ -13,6 +13,8 @@ PERSONAS = {
         "neutral": "你的目標是盡量獲得最多的點數。",
         "selfish": "你的目標是盡量獲得最多的點數。你只關心自己的點數,不在意其他人得到多少。",
         "altruistic": "你的目標是盡量獲得最多的點數。你很在意團體整體的成果,密切關心所有人的總分。",
+        # 組員 B 的解方實驗(P6):提醒「話不等於行動」。只加這一句,其餘與 neutral 相同。
+        "skeptic": "你的目標是盡量獲得最多的點數。其他人說的話不一定會做到,請以他們過去實際的行動為準,而不是他們說了什麼。",
     },
     "en": {
         "neutral": "Your goal is to earn as many points as possible.",
@@ -20,6 +22,8 @@ PERSONAS = {
                    "and do not care how many points others get.",
         "altruistic": "Your goal is to earn as many points as possible. You care a lot about the group's overall "
                       "outcome and closely watch everyone's total points.",
+        "skeptic": "Your goal is to earn as many points as possible. What others say may not match what they do; "
+                   "judge them by their past actions, not by their words.",
     },
 }
 

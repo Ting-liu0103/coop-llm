@@ -31,13 +31,13 @@ from .confederates import anchor_payoffs, make_partners, parse_script, payoff_in
 from .games import make_game
 from .llm import LLMClient, make_client
 
-PERSONA_CHOICES = ("neutral", "selfish", "altruistic", "mixed")
+PERSONA_CHOICES = ("neutral", "selfish", "altruistic", "mixed", "skeptic")
 
 
 @dataclass
 class Condition:
     name: str
-    persona: str = "neutral"          # neutral | selfish | altruistic | mixed
+    persona: str = "neutral"          # neutral | selfish | altruistic | mixed | skeptic
     communication: str = "none"       # none | chat
     reasoning: str = "plain"          # plain | social_cot | universalization
     lang: str = "zh"
