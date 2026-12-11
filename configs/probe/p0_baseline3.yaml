@@ -1,0 +1,9 @@
+# 組員 B 用的基準:與 p0_baseline.yaml 相同,但只含 allc、alld、betrayer(不含 tft),省時間。
+# 與主實驗使用同一套隨機種子規則,結果可與主實驗的 P0 對照。
+name: P0
+persona: neutral
+communication: none
+reasoning: plain
+lang: zh
+betray_round: 4
+confederates: [allc, alld, betrayer]

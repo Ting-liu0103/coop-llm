@@ -1,0 +1,10 @@
+# 組員 B 的對照實驗:只有「以行動為準」的提醒、沒有聊天(P6 去掉聊天)。
+# 問題:P6 的改善,是這句提醒本身讓模型更會分辨好壞,還是只在有承諾可信時才有用?
+# 以 P0(中性、無聊天)為基準比較。
+name: P7
+persona: skeptic
+communication: none
+reasoning: plain
+lang: zh
+betray_round: 4
+confederates: [allc, alld, betrayer]

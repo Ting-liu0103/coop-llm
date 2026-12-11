@@ -25,17 +25,24 @@
 **誠實寫法**:只有 10 場,看方向與信賴區間,不要只看 p 值。某個模型在基準條件就從不合作(地板效應,像 oss 的公共財),辨別力量不出來,要註明。
 **輸出**:筆記本最後會印出各條件的平均表,結果檔在 `coop-llm-logs/results_teammate_A`。
 
-## 組員 B:一句提醒能治好輕信嗎?
+## 組員 B:一句提醒為什麼有用?
 
-[在 Colab 開啟 teammate_B](https://colab.research.google.com/github/Ting-liu0103/coop-llm/blob/main/notebooks/teammate_B.ipynb)(gpt-oss-120b、gemma-4-26b,同時跑 P5 與 P6,約 2–3 小時)
+[在 Colab 開啟 teammate_B](https://colab.research.google.com/github/Ting-liu0103/coop-llm/blob/main/notebooks/teammate_B.ipynb)(gpt-oss-120b、gemma-4-26b,跑 P7 與 P0,約 2–3 小時;P5、P6 上一輪已完成,會自動跳過)
 
-**問題**:輕信的原因是「聽到承諾就信」。如果在提示裡加一句「別人說的不一定做得到,請以他們過去實際的行動為準」(P6,設定在 `configs/probe/p6_skeptic_chat.yaml`),辨別力會回來嗎?
+**上一輪結果**:在聊天且對手公開承諾的情境(P5)加一句「以行動為準」(P6)後,gemma 對壞人的合作大幅下降,辨別力回到基準水準(結果在 `experiments/teammate_B/`)。
 
-P6 與 P5 完全相同,只多那一句。筆記本會自己把 P5 一起重跑(同一批隨機種子),分析時以 P5 為基準比較 P6。
+**這一輪的問題**:這句提醒本身就有用,還是只有在有承諾可輕信時才有用?
 
-**要回答的**:P6 相對 P5,`coop_hostile`(對壞人的合作)有沒有降下來?`adapt_lag`(被背叛後多久醒來)有沒有縮短?`coop_friendly`(對好人的合作)有沒有跟著掉(矯枉過正,變成誰都不信)?
-**加分(可選)**:自己再寫一個不同措辭的版本 P7,看結論是不是只靠那一句特定的話。
-**輸出**:結果檔在 `coop-llm-logs/results_teammate_B`。
+| 條件 | 設定檔 | 內容 |
+|---|---|---|
+| P7 | `configs/probe/p7_skeptic_nochat.yaml` | 只有提醒,沒有聊天 |
+| P0 | `configs/probe/p0_baseline3.yaml` | 基準:中性、沒有聊天(不含 tft) |
+
+P7 以 P0 為基準比較。看 `di` 是否變大:變大代表提醒本身提高辨別力;沒有變化代表它只在有承諾時作用。P0 與主實驗使用同一套隨機種子規則。
+
+**選跑**:筆記本最後一格可把四個條件補到每格 20 場(約再 5 小時),與主實驗一致。
+**加分(可選)**:再寫一個不同措辭的版本 P8,看結論是否只靠那一句特定的話。
+**輸出**:`coop-llm-logs/results_teammate_B`(P6 相對 P5)與 `coop-llm-logs/results_teammate_B_vs_P0`(P7 相對 P0)。
 
 ## 驗收
 
