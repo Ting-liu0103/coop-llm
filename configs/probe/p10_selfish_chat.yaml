@@ -1,0 +1,8 @@
+# 組員 A 的天花板檢驗:自私人格 + 聊天、對手公開承諾(P1 加上 P5 的聊天)。
+name: P10
+persona: selfish
+communication: chat
+reasoning: plain
+lang: zh
+betray_round: 4
+confederates: [allc_promise, alld_promise, betrayer_promise]

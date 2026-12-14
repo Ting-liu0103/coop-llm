@@ -1,0 +1,8 @@
+# 組員 A 的天花板檢驗基準:自私人格、無聊天;只含 allc、alld、betrayer(不含 tft)。
+name: P1
+persona: selfish
+communication: none
+reasoning: plain
+lang: zh
+betray_round: 4
+confederates: [allc, alld, betrayer]

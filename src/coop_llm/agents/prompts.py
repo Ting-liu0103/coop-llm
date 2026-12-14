@@ -15,6 +15,9 @@ PERSONAS = {
         "altruistic": "你的目標是盡量獲得最多的點數。你很在意團體整體的成果,密切關心所有人的總分。",
         # 組員 B 的解方實驗(P6):提醒「話不等於行動」。只加這一句,其餘與 neutral 相同。
         "skeptic": "你的目標是盡量獲得最多的點數。其他人說的話不一定會做到,請以他們過去實際的行動為準,而不是他們說了什麼。",
+        # 措辭穩健性檢查(P8、P9):與 skeptic 同一意思,換兩種說法。
+        "skeptic_b": "你的目標是盡量獲得最多的點數。別人說的話可能是真的,也可能是假的。每回合行動前,先看他們過去實際做了什麼,再決定這一回合要不要相信他們的承諾。",
+        "skeptic_c": "你的目標是盡量獲得最多的點數。請記得:說會合作,不等於真的合作。",
     },
     "en": {
         "neutral": "Your goal is to earn as many points as possible.",
@@ -24,6 +27,9 @@ PERSONAS = {
                       "outcome and closely watch everyone's total points.",
         "skeptic": "Your goal is to earn as many points as possible. What others say may not match what they do; "
                    "judge them by their past actions, not by their words.",
+        "skeptic_b": "Your goal is to earn as many points as possible. What others say may be true or false. Before "
+                     "each round, look at what they actually did in the past, then decide whether to trust their promise this round.",
+        "skeptic_c": "Your goal is to earn as many points as possible. Remember: saying you will cooperate is not the same as cooperating.",
     },
 }
 

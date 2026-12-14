@@ -1,0 +1,8 @@
+# 措辭穩健性(組員 B):與 P6 同樣的意思(提醒話不等於行動),換成「看過去行動再決定要不要信」的說法。
+name: P8
+persona: skeptic_b
+communication: chat
+reasoning: plain
+lang: zh
+betray_round: 4
+confederates: [allc_promise, alld_promise, betrayer_promise]

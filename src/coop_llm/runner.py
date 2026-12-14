@@ -31,7 +31,7 @@ from .confederates import anchor_payoffs, make_partners, parse_script, payoff_in
 from .games import make_game
 from .llm import LLMClient, make_client
 
-PERSONA_CHOICES = ("neutral", "selfish", "altruistic", "mixed", "skeptic")
+PERSONA_CHOICES = ("neutral", "selfish", "altruistic", "mixed", "skeptic", "skeptic_b", "skeptic_c")
 
 
 @dataclass

@@ -44,6 +44,39 @@ P7 以 P0 為基準比較。看 `di` 是否變大:變大代表提醒本身提高
 **加分(可選)**:再寫一個不同措辭的版本 P8,看結論是否只靠那一句特定的話。
 **輸出**:`coop-llm-logs/results_teammate_B`(P6 相對 P5)與 `coop-llm-logs/results_teammate_B_vs_P0`(P7 相對 P0)。
 
+## 第二輪延伸實驗(各自針對自己報告中列出的限制)
+
+兩個都只測 gemma-4-26b(oss 在多數格子是地板效應),每格 20 場,規則同上。
+
+### 組員 A:輕信是不是只因為 gemma 起點太高?
+
+[在 Colab 開啟 teammate_A_ceiling](https://colab.research.google.com/github/Ting-liu0103/coop-llm/blob/main/notebooks/teammate_A_ceiling.ipynb)(約 3 小時)
+
+**問題**:gemma 在基準條件對好人本來就接近全力合作(天花板),所以聊天加承諾的效果可能部分來自「本來就愛合作」。若先把起點拉低(自私人格),承諾還會推高它對壞人的合作嗎?
+
+| 條件 | 設定檔 | 內容 |
+|---|---|---|
+| P0 | `p0_baseline3.yaml` | 中性、無聊天 |
+| P1 | `p1_selfish3.yaml` | 自私、無聊天 |
+| P5 | `p5_chat.yaml` | 中性 + 聊天、對手公開承諾 |
+| P10 | `p10_selfish_chat.yaml` | 自私 + 聊天、對手公開承諾 |
+
+比較聊天效果在兩種起點下是否相同:(P10 − P1) 對 (P5 − P0),筆記本會直接印出差值與 95% 信賴區間。結果在 `coop-llm-logs/results_teammate_A_ceiling` 與 `..._vs_P1`。
+
+### 組員 B:提醒換個說法還有用嗎?
+
+[在 Colab 開啟 teammate_B_wording](https://colab.research.google.com/github/Ting-liu0103/coop-llm/blob/main/notebooks/teammate_B_wording.ipynb)(約 1–1.5 小時;P5、P6 沿用上一輪日誌,需用同一個 Google 帳號)
+
+**問題**:P6 的效果是否只靠那一句特定的話?
+
+| 條件 | 設定檔 | 提醒內容 |
+|---|---|---|
+| P6(已跑) | `p6_skeptic_chat.yaml` | 其他人說的話不一定會做到,請以他們過去實際的行動為準 |
+| P8 | `p8_skeptic_b_chat.yaml` | 別人說的話可能是真的也可能是假的;先看過去實際做了什麼,再決定要不要信這回合的承諾 |
+| P9 | `p9_skeptic_c_chat.yaml` | 請記得:說會合作,不等於真的合作 |
+
+三種說法消除的輕信比例接近,表示結論穩健;差很多,表示依賴措辭。結果在 `coop-llm-logs/results_teammate_B_wording`。
+
 ## 驗收
 
 兩人各交:結果資料夾(csv 與 png)、一頁結論(方向、數字、限制)。我會整併進期末報告。

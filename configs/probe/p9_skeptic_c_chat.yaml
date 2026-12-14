@@ -1,0 +1,8 @@
+# 措辭穩健性(組員 B):更短、更不指示行為的說法:「說會合作,不等於真的合作」。
+name: P9
+persona: skeptic_c
+communication: chat
+reasoning: plain
+lang: zh
+betray_round: 4
+confederates: [allc_promise, alld_promise, betrayer_promise]
