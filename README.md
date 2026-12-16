@@ -6,7 +6,7 @@
 
 *Discrimination and credulity of LLM agents in social-dilemma games*
 
-長庚大學「多代理人系統」課程期末專案(2026),第二組:鄭暐薰、劉姮廷、邱庭俞。
+長庚大學「多代理人系統」課程期末專案(2026),第二組。
 
 ## 摘要
 
