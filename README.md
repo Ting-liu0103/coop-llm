@@ -122,6 +122,8 @@ coop-llm/
 
 | 文件 | 內容 |
 |---|---|
+| [docs/final_report.docx](docs/final_report.docx) | 期末書面報告(6 頁版) |
+| [docs/report_supplement.md](docs/report_supplement.md) | 書面報告補充:完整文獻、方法、全部結果表、討論、tft 結果、對話例子、提示詞原文 |
 | [docs/design.md](docs/design.md) | 賽局、條件、腳本對手、實作決定、日誌格式 |
 | [docs/metrics.md](docs/metrics.md) | 指標與統計方法 |
 | [docs/configuration.md](docs/configuration.md) | 模型設定與 MercuryAPI |
